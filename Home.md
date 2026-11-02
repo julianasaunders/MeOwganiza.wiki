@@ -1,7 +1,7 @@
 # CaosZero 2.0
 
 Bem-vindo à wiki do **CaosZero 2.0**, um automatizador de tarefas com arquivos
-desenvolvido para o projeto integrador de **Sistemas Operacionais** (tema 4.5).
+desenvolvido para o projeto integrador de **Sistemas Operacionais**.
 
 ## O que é
 
