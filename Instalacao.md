@@ -2,9 +2,19 @@
 
 ## Requisitos
 
-- Python **3.10** ou superior.
+- Python **3.10** ou superior (para executar pelo código-fonte).
 - Git (para clonar o repositório).
-- Windows, Linux ou macOS.
+- Windows, Linux ou macOS para a CLI.
+- Windows para o executável nativo `.exe`; Linux x86_64 para o executável desktop Linux.
+
+## Download dos aplicativos
+
+Acesse a **[página de downloads](https://julianasaunders.github.io/MeOwganiza/download.html)** e escolha o pacote do seu sistema:
+
+| Sistema | Arquivo |
+| --- | --- |
+| **Windows 10/11** | `MeOwganiza.exe` |
+| **Linux x86_64** | `MeOwganiza-linux-x86_64.tar.gz` |
 
 ## Opção 1 — direto do repositório
 

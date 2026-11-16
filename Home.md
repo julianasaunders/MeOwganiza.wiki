@@ -5,7 +5,7 @@ desenvolvido para o projeto integrador de **Sistemas Operacionais**.
 
 ## O que é
 
-Uma CLI em Python que:
+Um aplicativo desktop (Windows e Linux) e uma CLI em Python que:
 
 - organiza arquivos por categoria;
 - renomeia em massa;
@@ -27,15 +27,15 @@ Uma CLI em Python que:
 | [Conceitos de SO](Conceitos-de-SO) | Teoria aplicada ao código |
 | [Automação](Automacao) | Scripts, cron e Agendador de Tarefas |
 | [Perguntas frequentes](Perguntas-Frequentes) | Dúvidas comuns |
-| [Apresentação](Apresentacao) | Roteiro de 10 a 15 minutos |
 
 ## Links
 
 - [Repositório](https://github.com/julianasaunders/MeOwganiza)
+- [Download](https://julianasaunders.github.io/MeOwganiza/download.html)
+- [Demonstração](https://julianasaunders.github.io/MeOwganiza/)
 - [Issues](https://github.com/julianasaunders/MeOwganiza/issues)
 - [Pull requests](https://github.com/julianasaunders/MeOwganiza/pulls)
-- [Release v2.0.0](https://github.com/julianasaunders/MeOwganiza/releases/tag/v2.0.0)
-- [Página do projeto](https://julianasaunders.github.io/MeOwganiza/)
+- [Releases](https://github.com/julianasaunders/MeOwganiza/releases)
 
 ## Equipe
 
