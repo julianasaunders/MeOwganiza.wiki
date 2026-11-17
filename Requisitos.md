@@ -2,6 +2,7 @@
 
 ## Requisitos Funcionais (RF)
 
+
 | Código | Requisito |
 | --- | --- |
 | **RF01** | Analisar uma pasta e planejar a organização dos arquivos |
@@ -11,7 +12,7 @@
 | **RF05** | Registrar operações, gerar relatórios e permitir desfazer uma execução |
 | **RF06** | Diagnosticar recursos e permissões relevantes do sistema |
 
-## Requisitos Não Funcionais (RNF)
+### Requisitos não funcionais (RNF)
 
 | Código | Requisito |
 | --- | --- |
@@ -20,5 +21,4 @@
 | **RNF03** | Executar a CLI em Windows, Linux e macOS com Python 3.10+ |
 | **RNF04** | Não exigir dependências externas para a CLI; `pywebview` é opcional para a janela nativa |
 | **RNF05** | Manter registros locais para apoiar a reversibilidade |
-
 Voltar para [Home](Home).
